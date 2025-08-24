@@ -1,0 +1,15 @@
+@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+}
+<section>
+  <h2>Welcome</h2>
+  <p>This app demonstrates:</p>
+  <ul>
+    <li>Model binding with complex types & collections</li>
+    <li>Partial views for reusable UI</li>
+    <li>Custom routing (e.g., <code>/Products/{id}</code>)</li>
+  </ul>
+  <p><a class="btn" asp-page="/Products/Index">View Products</a> <a class="btn" asp-page="/Products/Add">Add Product</a></p>
+</section>

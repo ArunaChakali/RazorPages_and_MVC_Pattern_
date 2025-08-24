@@ -1,0 +1,51 @@
+@page
+@model ProductsAddModel
+@{
+    ViewData["Title"] = "Add Product";
+}
+<section>
+  <h2>Add Product</h2>
+  <form method="post">
+    <div class="field">
+      <label asp-for="Name"></label>
+      <input asp-for="Name" />
+      <span class="validation" asp-validation-for="Name"></span>
+    </div>
+    <div class="field">
+      <label asp-for="Description"></label>
+      <textarea asp-for="Description" rows="4"></textarea>
+    </div>
+
+    <h3>Categories</h3>
+    <div id="categories"></div>
+    <button type="button" class="btn secondary" id="addCat">+ Add Category</button>
+
+    <div style="margin-top:16px">
+      <button class="btn" type="submit">Save</button>
+      <a class="btn secondary" asp-page="Index">Cancel</a>
+    </div>
+  </form>
+
+  @section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+    <script>
+      let catIndex = 0;
+      const container = document.getElementById('categories');
+      const addBtn = document.getElementById('addCat');
+      function addCategoryRow(value=''){
+        const wrap = document.createElement('div');
+        wrap.className = 'field row';
+        wrap.innerHTML = `
+          <input name="CategoryNames[\${catIndex}]" placeholder="Category name" value="\${value}" />
+          <button class="btn danger remove" type="button">Remove</button>
+        `;
+        container.appendChild(wrap);
+        wrap.querySelector('.remove').addEventListener('click', () => wrap.remove());
+        catIndex++;
+      }
+      addBtn.addEventListener('click', ()=> addCategoryRow());
+      // start with one row
+      addCategoryRow();
+    </script>
+  }
+</section>

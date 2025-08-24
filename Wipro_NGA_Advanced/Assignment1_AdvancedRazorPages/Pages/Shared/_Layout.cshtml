@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>@ViewData["Title"] - Advanced Razor Pages</title>
+  <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>Advanced Razor Pages</h1>
+    <nav>
+      <a asp-page="/Index">Home</a>
+      <a asp-page="/Products/Index">Products</a>
+      <a asp-page="/Products/Add">Add Product</a>
+    </nav>
+  </header>
+
+  <main class="container card">
+    @RenderBody()
+  </main>
+
+  <footer class="container footer">
+    <small>© Wipro NGA .NET Cohort — Advanced Razor Pages</small>
+  </footer>
+
+  @RenderSection("Scripts", required: false)
+</body>
+</html>

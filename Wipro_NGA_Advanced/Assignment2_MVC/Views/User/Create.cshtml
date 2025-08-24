@@ -1,0 +1,59 @@
+@model Assignment2_MVC.Models.User
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "Add User";
+}
+<section class="card form-card">
+    <h2>Add User</h2>
+
+    <form asp-action="Create" method="post" novalidate>
+        <div class="form-grid">
+            <div class="field">
+                <label asp-for="FirstName"></label>
+                <input asp-for="FirstName" />
+                <span class="validation" asp-validation-for="FirstName"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="LastName"></label>
+                <input asp-for="LastName" />
+                <span class="validation" asp-validation-for="LastName"></span>
+            </div>
+
+            <div class="field">
+                <label asp-for="Age"></label>
+                <input asp-for="Age" type="number" />
+                <span class="validation" asp-validation-for="Age"></span>
+            </div>
+        </div>
+
+        <hr />
+        <h3>Address</h3>
+        <div class="form-grid">
+            <div class="field">
+                <label asp-for="Address.Street"></label>
+                <input asp-for="Address.Street" />
+                <span class="validation" asp-validation-for="Address.Street"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Address.City"></label>
+                <input asp-for="Address.City" />
+                <span class="validation" asp-validation-for="Address.City"></span>
+            </div>
+            <div class="field">
+                <label asp-for="Address.ZipCode"></label>
+                <input asp-for="Address.ZipCode" />
+                <span class="validation" asp-validation-for="Address.ZipCode"></span>
+            </div>
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn primary">Submit</button>
+            <a class="btn secondary" href="/">Cancel</a>
+        </div>
+    </form>
+</section>
+
+@section Scripts {
+    <partial name="~/Views/Shared/_ValidationScriptsPartial.cshtml" />
+}

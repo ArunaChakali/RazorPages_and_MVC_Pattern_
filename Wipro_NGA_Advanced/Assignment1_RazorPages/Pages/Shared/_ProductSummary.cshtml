@@ -1,0 +1,12 @@
+@model Assignment1_RazorPages.Models.Product
+
+<div class="product-card">
+    <h2>@Model.Name</h2>
+    <p>@Model.Description</p>
+    <ul>
+        @foreach (var category in Model.Categories)
+        {
+            <li>@category.Name</li>
+        }
+    </ul>
+</div>

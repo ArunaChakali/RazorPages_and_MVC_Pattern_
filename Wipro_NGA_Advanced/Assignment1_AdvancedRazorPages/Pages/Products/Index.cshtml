@@ -1,0 +1,22 @@
+@page
+@model ProductsIndexModel
+@{
+    ViewData["Title"] = "Products";
+}
+<section>
+  <h2>Products</h2>
+  @if(!Model.Products.Any())
+  {
+      <p class="muted">No products yet. <a asp-page="Add">Add one</a>.</p>
+  }
+  else
+  {
+      <div class="grid">
+      @foreach (var p in Model.Products)
+      {
+          <partial name="_ProductSummary" model="p" />
+      }
+      </div>
+  }
+  <p><a class="btn" asp-page="Add">Add Product</a></p>
+</section>

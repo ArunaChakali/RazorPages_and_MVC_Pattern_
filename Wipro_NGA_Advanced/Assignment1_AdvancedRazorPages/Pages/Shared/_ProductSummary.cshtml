@@ -1,0 +1,18 @@
+@model Product
+<div class="card item">
+  <h3>@Model.Name</h3>
+  @if (!string.IsNullOrWhiteSpace(Model.Description))
+  {
+    <p>@Model.Description</p>
+  }
+  @if (Model.Categories?.Any() == true)
+  {
+    <div class="chips">
+      @foreach (var c in Model.Categories)
+      {
+        <span class="chip">@c.Name</span>
+      }
+    </div>
+  }
+  <p><a class="btn" asp-page="Details" asp-route-id="@Model.ProductID">View Details</a></p>
+</div>

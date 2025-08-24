@@ -1,0 +1,16 @@
+@page
+@model Assignment1_RazorPages.Pages.Products.IndexModel
+@{
+    ViewData["Title"] = "Products";
+}
+
+<h1>Product List</h1>
+
+<a asp-page="Create">Add New Product</a>
+
+<div class="product-list">
+    @foreach (var product in Model.Products)
+    {
+        <partial name="_ProductSummary" model="product" />
+    }
+</div>

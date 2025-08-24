@@ -1,0 +1,29 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Wipro_NGA_Advanced", "Wipro_NGA_Advanced", "{535C648C-9EAF-8E0A-DE05-7DB8350B7199}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assignment1_AdvancedRazorPages", "Wipro_NGA_Advanced\Assignment1_AdvancedRazorPages\Assignment1_AdvancedRazorPages.csproj", "{3E0BA459-4EB4-6C73-7EE8-53C938339861}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3E0BA459-4EB4-6C73-7EE8-53C938339861}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3E0BA459-4EB4-6C73-7EE8-53C938339861}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3E0BA459-4EB4-6C73-7EE8-53C938339861}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3E0BA459-4EB4-6C73-7EE8-53C938339861}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{3E0BA459-4EB4-6C73-7EE8-53C938339861} = {535C648C-9EAF-8E0A-DE05-7DB8350B7199}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {9208294E-42CC-42F5-8292-57BD0EBA5E7E}
+	EndGlobalSection
+EndGlobal

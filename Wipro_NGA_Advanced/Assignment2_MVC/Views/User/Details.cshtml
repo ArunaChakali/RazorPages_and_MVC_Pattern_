@@ -1,0 +1,26 @@
+@model Assignment2_MVC.Models.User
+@{
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    ViewData["Title"] = "User Details";
+}
+<section class="card">
+    <h2>User Details</h2>
+
+    <div class="detail-grid">
+        <div class="detail">
+            <h3>@Model.FirstName @Model.LastName</h3>
+            <p><strong>Age:</strong> @Model.Age</p>
+        </div>
+
+        <div class="detail">
+            <h4>Address</h4>
+            <p>@Model.Address.Street</p>
+            <p>@Model.Address.City - @Model.Address.ZipCode</p>
+        </div>
+    </div>
+
+    <p style="margin-top:16px">
+        <a class="btn primary" href="/User/Create">Add Another</a>
+        <a class="btn secondary" href="/">Home</a>
+    </p>
+</section>
